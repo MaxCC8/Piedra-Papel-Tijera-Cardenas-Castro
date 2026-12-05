@@ -13,3 +13,6 @@ Pasé del diagrama de flujo al código en Python. Para ordenar cada ronda utilic
 
 ## Innovación y siguientes pasos
 Con el objetivo de darle identidad propia a este clásico, diseñé una portada en arte ASCII estilo pixel art que hace a la terminal una experiencia retro. De esta forma logré unir la teoría de lógica de programación con el diseño visual que planteé desde el principio. Para la entrega final (el otro 50%) sumaré el marcador de puntos acumulado, rachas de victorias y modos de partida.
+
+## Video explicativo y demostrativo (Avance del 50%)
+https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/rocardenasca_uide_edu_ec/IQDsm6BamVruQ7VwzjDJcL-kAeyb5Uaj8gaehPYS8G8XLn8?e=8gfkfc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
