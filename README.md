@@ -9,9 +9,11 @@ En este repositorio subo el primer avance de mi juego de Piedra, Papel o Tijera 
 Tres cosas me ayudaron a armar esta primera versión. Lo primero que hice fue dibujar el diagrama de flujo con sus rombos de decisión para tener claro cada camino antes de tocar el código. En segundo lugar, combiné un bucle while con estructuras condicionales, operadores relacionales y operadores lógicos en Python. También importé la librería random para que la computadora pueda elegir su jugada al azar y hacer el juego funcional.
 
 * Evolución de código y manejo de errores
+  
 Pasé del diagrama de flujo al código en Python. Para ordenar cada ronda utilicé un bucle while. Lo combiné con condicionales "if", "elif" y "else" y operadores lógicos "and" y "or". También pensé en los errores más comunes que se pueden cometer al escribir. Por eso puse avisos por si el jugador elige una opción fuera del menú. Lo mismo ocurre si comete un error al escribir su jugada, evitando así que el programa falle. También añadí una pregunta antes de salir para que no se cerrara el juego por error.
 
 * Innovación y siguientes pasos
+  
 Con el objetivo de darle identidad propia a este clásico, diseñé una portada en arte ASCII estilo pixel art que hace a la terminal una experiencia retro. De esta forma logré unir la teoría de lógica de programación con el diseño visual que planteé desde el principio. Para la entrega final (el otro 50%) sumaré el marcador de puntos acumulado, rachas de victorias y modos de partida.
 
 * Video explicativo y demostrativo (Avance del 50%):
