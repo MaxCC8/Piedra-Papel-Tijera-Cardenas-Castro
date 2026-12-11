@@ -16,3 +16,25 @@ Con el objetivo de darle identidad propia a este clásico, diseñé una portada 
 
 ## Video explicativo y demostrativo (Avance del 50%)
 https://mailinternacionaledu-my.sharepoint.com/:v:/g/personal/rocardenasca_uide_edu_ec/IQDsm6BamVruQ7VwzjDJcL-kAeyb5Uaj8gaehPYS8G8XLn8?e=8gfkfc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+
+## Proyecto Integrador: Piedra, Papel o Tijera (Edición Retro)
+
+* **Nombre del proyecto:** El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas (Piedra, Papel o Tijera en Python)
+* **Integrante:** Roberto Maximiliano Cárdenas Castro
+* **Fecha:** 13 de diciembre de 2026
+
+## Objetivo del sistema
+Desarrollar una aplicación interactiva en terminal con estética retro que funcione como una pausa activa rápida y accesible durante jornadas de estudio o trabajo, aplicando estructuras de datos, condicionales, bucles y funciones en Python.
+
+## Descripción de funcionalidades (Versión Final 100%)
+* **Estética retro en terminal:** Portada con brillos de 4 puntas en arte ASCII y carteles visuales para victoria, derrota, empate y explosión.
+* **Modo de juego continuo:** Bucle principal y bucle de partida que permiten jugar ronda tras ronda sin cerrar el programa, con opción de volver al menú presionando `3`.
+* **Marcador y racha en tiempo real:** Conteo dinámico de puntos del jugador, puntos de la computadora y racha de victorias consecutivas.
+* **Leyenda secreta de la "Bomba":** Probabilidad aleatoria de 1 en 8 de desbloquear una cuarta jugada especial que roba 2 puntos al rival o provoca una explosión mutua en arte ASCII (-4 puntos para ambos) en caso de empate de bombas.
+* **Validación de errores:** Filtros que aceptan jugadas en mayúsculas o minúsculas y bloquean opciones no permitidas.
+
+## Impacto tecnológico en la sociedad
+Pasar muchas horas frente a pantallas genera fatiga mental. Este software demuestra cómo una herramienta ligera y nostálgica puede servir como pausa activa saludable, permitiendo despejar la mente en pocos minutos sin depender de internet ni de otros jugadores.
+
+## Video demostrativo final
+[Ver video demostrativo del juego completo](PEGA_AQUI_EL_LINK_DE_TU_VIDEO_FINAL)
